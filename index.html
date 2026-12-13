@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventory System — Sistema de Gestión de Inventario y Ventas (Código Fuente en Venta)</title>
+  <meta name="description" content="Sistema completo fullstack de inventario, ventas, compras, caja, créditos y reportes. Backend NestJS + Frontend React 19. Código fuente a la venta. Incluye imágenes y videos del sistema."/>
+  <link rel="preload" as="image" href="images/home.png"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Inventory<span>System</span></a>
+      <nav class="nav">
+        <a href="#hero">Inicio</a>
+        <a href="#features">Características</a>
+        <a href="#modules">Módulos</a>
+        <a href="#gallery">Galería</a>
+        <a href="#videos">Videos</a>
+        <a href="#pricing">Precios</a>
+        <a href="#contact" class="btn btn-primary">Comprar licencia</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Código fuente en venta</span>
+        <h1>Sistema completo de gestión de inventario, ventas y caja</h1>
+        <p>Backend en <strong>NestJS 12</strong> y frontend en <strong>React 19 + Vite</strong>. 27 módulos, 2909 tests, Docker listo para producción. Código fuente privado a la venta por única vez.</p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary btn-large">Ver precios y planes</a>
+          <a href="#videos" class="btn btn-outline">Ver demostración</a>
+        </div>
+        <div class="hero-price">
+          <strong>Desde $4,000 USD</strong> <span class="price-note">pago único, licencia comercial privada</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline poster="images/home.png">
+          <source src="videos/promo-sin-bgm.mp4" type="video/mp4"/>
+          Tu navegador no soporta video.
+        </video>
+        <p class="video-caption">Vista rápida del sistema en funcionamiento</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title">¿Qué incluye el código fuente?</h2>
+      <div class="features-grid">
+        <div class="card">
+          <h3>📦 27 módulos de negocio</h3>
+          <p>Inventario, compras, ventas, devoluciones, caja, clientes, créditos, proveedores, almacenes, reportes y más.</p>
+        </div>
+        <div class="card">
+          <h3>🔐 Seguridad avanzada</h3>
+          <p>JWT con refresh tokens, 2FA (TOTP + WebAuthn), RBAC, rate limiting, encriptación AES-256-GCM y auditoría completa.</p>
+        </div>
+        <div class="card">
+          <h3>🧪 2909 tests (100% verde)</h3>
+          <p>1612 tests de API y 1297 de frontend, 95% de cobertura backend. Listo para producción.</p>
+        </div>
+        <div class="card">
+          <h3>🐳 Dockerizado</h3>
+          <p>Docker Compose con PostgreSQL y Redis. Despliegue en un solo comando en cualquier VPS o la nube.</p>
+        </div>
+        <div class="card">
+          <h3>📸 69 screenshots + manual</h3>
+          <p>Documentación visual completa por módulo y manual de usuario en HTML y PDF.</p>
+        </div>
+        <div class="card">
+          <h3>📊 15+ tipos de reportes</h3>
+          <p>Valuación de inventario, margen de utilidad, ventas por producto, vencimientos, stock bajo, kardex y más.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" class="modules bg-light">
+    <div class="container">
+      <h2 class="section-title">Módulos del sistema</h2>
+      <div class="modules-grid">
+        <div class="module-col">
+          <h4>Seguridad</h4>
+          <ul>Auth · Usuarios · Roles · Auditoría · JWT · Validación de permisos</ul>
+        </div>
+        <div class="module-col">
+          <h4>Catálogos</h4>
+          <ul>Productos · Proveedores · Impuestos · Categorías</ul>
+        </div>
+        <div class="module-col">
+          <h4>Operaciones</h4>
+          <ul>Inventario · Compras · Ventas · Devoluciones · Transferencias · Caja</ul>
+        </div>
+        <div class="module-col">
+          <h4>Clientes</h4>
+          <ul>Clientes · Créditos y cobranzas</ul>
+        </div>
+        <div class="module-col">
+          <h4>Reportes</h4>
+          <ul>Dashboard · Ventas por producto · Margen · Clientes top · Vencimientos · Stock bajo</ul>
+        </div>
+        <div class="module-col">
+          <h4>Infraestructura</h4>
+          <ul>Archivos · Salud del sistema · Notificaciones · Tasas de cambio · Webhooks</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2 class="section-title">Galería del sistema</h2>
+      <p class="section-sub">69 screenshots del sistema funcionando. Muestra representativa a continuación.</p>
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Las imágenes se insertan con JS -->
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" class="videos bg-light">
+    <div class="container">
+      <h2 class="section-title">Videos de demostración</h2>
+      <p class="section-sub">Videos reales del sistema en uso: punto de venta, caja, inventario y promo.</p>
+      <div class="videos-grid">
+        <div class="video-card">
+          <video controls poster="images/home.png">
+            <source src="videos/demo-venta-pos-ticket.mp4" type="video/mp4"/>
+          </video>
+          <p>Venta POS y ticket</p>
+        </div>
+        <div class="video-card">
+          <video controls poster="images/inventory-list.png">
+            <source src="videos/demo-inventario-ventas.mp4" type="video/mp4"/>
+          </video>
+          <p>Inventario y ventas</p>
+        </div>
+        <div class="video-card">
+          <video controls poster="images/cash-register-list.png">
+            <source src="videos/demo-cajas-corte.mp4" type="video/mp4"/>
+          </video>
+          <p>Cajas y corte</p>
+        </div>
+        <div class="video-card">
+          <video controls poster="images/home.png">
+            <source src="videos/promo-sin-bgm.mp4" type="video/mp4"/>
+          </video>
+          <p>Promo del sistema</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2 class="section-title">Precios y planes</h2>
+      <div class="pricing-grid">
+        <div class="plan featured">
+          <span class="plan-tag">Más vendido</span>
+          <h3>Licencia de código fuente</h3>
+          <div class="plan-price"><span class="currency">$</span><span class="amount">4,000</span><span class="period">USD</span></div>
+          <p class="plan-note">Pago único · licencia comercial privada</p>
+          <ul class="plan-list">
+            <li>✅ Código fuente completo (27 módulos)</li>
+            <li>✅ 69 screenshots + manual de usuario</li>
+            <li>✅ Documentación de la API completa</li>
+            <li>✅ setup.sh para instalación automática</li>
+            <li>✅ Licencia para uso propio o comercial</li>
+            <li>❌ Hosting y soporte mensual (se contratan aparte)</li>
+            <li>❌ Dominio y configuración de servidor</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block">Comprar licencia</a>
+        </div>
+        <div class="plan">
+          <h3>Hosting y soporte — Básico</h3>
+          <div class="plan-price"><span class="currency">$</span><span class="amount">19</span><span class="period">/mes</span></div>
+          <ul class="plan-list">
+            <li>✅ 1 sede, hasta 3 usuarios</li>
+            <li>✅ Backups diarios (30 días)</li>
+            <li>✅ Respuesta ≤ 24 h, SLA 99,5%</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Contratar</a>
+        </div>
+        <div class="plan">
+          <h3>Hosting y soporte — Pro</h3>
+          <div class="plan-price"><span class="currency">$</span><span class="amount">49</span><span class="period">/mes</span></div>
+          <ul class="plan-list">
+            <li>✅ Hasta 2 sedes y 8 usuarios</li>
+            <li>✅ Backups diarios (30 días)</li>
+            <li>✅ Respuesta ≤ 4 h, SLA 99,7%</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Contratar</a>
+        </div>
+        <div class="plan">
+          <h3>Hosting y soporte — Empresa</h3>
+          <div class="plan-price"><span class="currency">$</span><span class="amount">99</span><span class="period">/mes</span></div>
+          <ul class="plan-list">
+            <li>✅ Sedes y usuarios ilimitados</li>
+            <li>✅ Backups diarios (30 días)</li>
+            <li>✅ Respuesta ≤ 2 h, SLA 99,9%</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Contratar</a>
+        </div>
+      </div>
+      <p class="pricing-note">Formas de pago: pago móvil, transferencia bancaria, Zelle o USDT/criptomonedas.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="section-title">¿Listo para comprar?</h2>
+        <p>Contáctanos para adquirir la licencia del código fuente o solicitar más información.</p>
+        <div class="contact-item">
+          <strong>Correo:</strong> <a href="mailto:joseesteves199930@gmail.com">joseesteves199930@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>Formas de pago:</strong> pago móvil, transferencia bancaria, Zelle o USDT/criptomonedas.
+        </div>
+        <div class="contact-item">
+          <strong>Soporte:</strong> Lunes a viernes, 8:00 a.m. – 6:00 p.m.
+        </div>
+        <p class="legal">Este software está protegido por derechos de autor. La redistribución no autorizada está prohibida.</p>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" novalidate>
+          <input type="hidden" name="contact" value="sales-page"/>
+          <div class="form-group">
+            <label>Nombre</label>
+            <input type="text" name="name" required placeholder="Tu nombre"/>
+          </div>
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" name="email" required placeholder="correo@ejemplo.com"/>
+          </div>
+          <div class="form-group">
+            <label>Mensaje</label>
+            <textarea name="message" rows="5" required placeholder="¿Qué plan te interesa?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+        </form>
+        <div class="form-ok" style="display:none;">¡Mensaje enviado! Te responderemos a la brevedad.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Inventory<span>System</span></div>
+      <p>Sistema de gestión de inventario y ventas — código fuente en venta.</p>
+      <p class="footer-copy">&copy; 2026 Inventory System. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
